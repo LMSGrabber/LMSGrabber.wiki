@@ -1,0 +1,1 @@
+In order to contribute to this project you must first install an IDE such as Eclipse or IntelliJ. Also you must follow our Contributor Code of Conduct.
