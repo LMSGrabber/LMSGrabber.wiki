@@ -2,4 +2,4 @@
 
 2.[ Development](https://github.com/LMSGrabber/LMSGrabber/wiki/Development)
 + [Installation](https://github.com/LMSGrabber/LMSGrabber/wiki/Installation) 
-+ [Contributor Code of Conduct](https://github.com/LMSGrabber/LMSGrabber/wiki/Contributing)
++ [Contributing](https://github.com/LMSGrabber/LMSGrabber/wiki/Contributing)
