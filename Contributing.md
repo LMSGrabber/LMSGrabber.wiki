@@ -1,0 +1,1 @@
+Be sure to read our [Style Guide](https://github.com/LMSGrabber/LMSGrabber/wiki/Style-Guide) and our [Code of Conduct](https://github.com/LMSGrabber/LMSGrabber/wiki/Code-of-Conduct)!
