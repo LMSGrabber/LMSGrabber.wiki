@@ -1,0 +1,8 @@
+Currently, all Java code in LMS Grabber is expected to be formatted using the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html). Pull requests are expected to follow the style guide before being accepted.
+
+We've included a copy of the settings files for Eclipse and IntelliJ. You can find a guide below on how to apply these changes.
+
+| Tool | Instructions |
+| --- | --- |
+| Eclipse |<ul><li>Download <a href="https://www.eclipse.org/downloads/">Eclipse</a></li><li>Download <a href="https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml">Google Style Guide</a> (ctrl+s)</li><li>Install Eclipse for your platform</li><li>Install Google Style Guide <ul><li>Under `Window/Preferences`, select `Java/Code Style/Formatter`</li><li>Import the settings file by selecting `Import`</li></ul></li></ul>|
+| IntelliJ |<ul><li>Download <a href="https://www.jetbrains.com/idea/download/">IntelliJ</a></li><li>Download <a href="https://raw.githubusercontent.com/google/styleguide/gh-pages/intellij-java-google-style.xml">Google Style Guide</a> (ctrl+s)</li><li>Install IntelliJ for your platform</li><li>Install Google Style Guide <ul><li>Windows <ul><li>Copy the XML file into your `config/codestyles` directory located in the IntelliJ home directory</li><li>Under `Settings -> Editor -> Code Style`, select the `google-styleguide` as current code style</li></ul></li><li>Mac <ul><li>Under `Preferences -> Editor -> Code Style`, select `Manage`</li><li>Import the downloaded style settings file</li><li>Select `GoogleStyle` as the new coding style</li></ul></li></ul></li></ul>|
